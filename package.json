@@ -1,0 +1,27 @@
+{
+  "name": "typescript-learning",
+  "version": "1.0.0",
+  "description": "",
+  "main": "basic.js",
+  "scripts": {
+
+    "start": "node /dist/index.js",
+    "dev":"npx tsc"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Brijesh5517/TypeScript-Learning.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Brijesh5517/TypeScript-Learning/issues"
+  },
+  "homepage": "https://github.com/Brijesh5517/TypeScript-Learning#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
