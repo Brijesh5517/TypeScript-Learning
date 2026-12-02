@@ -10,4 +10,9 @@ const user = {
     age: 23,
     email: "brihhhg"
 };
+const cfg = {
+    appname: "MasterJi",
+    version: 1
+};
+// cfg.appname="akjbdsa"
 //# sourceMappingURL=interfacesinTs.js.map
