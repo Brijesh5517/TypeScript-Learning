@@ -1,8 +1,6 @@
-"use strict";
 // class User{
 //     name:string;
 //     constructor(name:string){
-Object.defineProperty(exports, "__esModule", { value: true });
 //         console.log("Inside construtor ",this);
 //         this.name=name;
 //         //console.log("Inside construtor ",this);
@@ -57,4 +55,5 @@ class User {
 }
 const u = new User("Brijesh");
 console.log(u.name);
+export {};
 //# sourceMappingURL=oops.js.map

@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 const myobj = {
     name: "brijesh",
     age: 23
@@ -26,4 +24,5 @@ const mynewobject = {
     quantity: 20
 };
 console.log(mynewobject);
+export {};
 //# sourceMappingURL=objectsinTs.js.map

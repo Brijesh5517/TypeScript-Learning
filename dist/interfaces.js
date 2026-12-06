@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 ;
 const user = {
     name: "Brijesh",
@@ -24,4 +22,5 @@ function combine(a, b) {
 console.log(combine(5, 7));
 console.log(combine(7, 5));
 console.log(combine(566, 7));
+export {};
 //# sourceMappingURL=interfaces.js.map

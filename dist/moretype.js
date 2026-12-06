@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 let num = 123;
 let newnum = num;
 let num2 = 123;
@@ -11,4 +9,5 @@ function printme(msg) {
     console.log(msg);
 }
 console.log(printme("Hello brijesh"));
+export {};
 //# sourceMappingURL=moretype.js.map

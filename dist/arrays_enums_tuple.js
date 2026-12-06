@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 const myarray = ["Br", "ij", "esh"];
 const mynum = [3, 5, 6, 7];
 const newarray = [6, 3, 5, 8];
@@ -47,8 +45,10 @@ var newStatus;
 })(newStatus || (newStatus = {}));
 let mystatusnew = newStatus.Approved;
 // console.log(mystatusnew)
-const t = [" Brijesh", 25];
+let t = [" Brijesh", 25];
 console.log(t);
 t.push("Brijesh.lnu");
 console.log(t);
+t = ["rbijesh", 2];
+export {};
 //# sourceMappingURL=arrays_enums_tuple.js.map

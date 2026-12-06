@@ -1,7 +1,5 @@
-"use strict";
 // let varname="Brijesh";
 // let value:any="Brijesh";
-Object.defineProperty(exports, "__esModule", { value: true });
 // value=123;
 // value=true;
 // let apiRequestStatus:"Success"|"Failed"|"Error"|"Pending"="Pending";
@@ -34,6 +32,7 @@ function isString(value) {
 }
 let data = "Brijesh";
 console.log(typeof data);
+export {};
 // if (isString(data)) {
 //     console.log(data.toUpperCase());
 // }

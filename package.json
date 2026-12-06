@@ -4,10 +4,8 @@
   "description": "",
   "main": "basic.js",
   "scripts": {
-
     "start": "node /dist/index.js",
-    "dev":"npx tsc"
-
+    "dev": "npx tsc"
   },
   "repository": {
     "type": "git",
@@ -16,12 +14,15 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/Brijesh5517/TypeScript-Learning/issues"
   },
   "homepage": "https://github.com/Brijesh5517/TypeScript-Learning#readme",
   "devDependencies": {
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "axios": "^1.22.0"
   }
 }
